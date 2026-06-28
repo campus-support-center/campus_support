@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Campus Support Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a href="#hero" class="nav-logo"><i class="fa-solid fa-graduation-cap"></i> Campus<span>Support</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-cta">Get Started</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="mobile-cta">Get Started →</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-grid-lines"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-circle-check"></i> Trusted by 100+ Students</div>
+      <h1 class="hero-title">Empowering Students for <span class="highlight">Academic &amp; Professional</span> Success.</h1>
+      <p class="hero-sub">Expert guidance in Academic Writing, Project Development, and Career Building — so you can focus on growing.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary"><i class="fa-solid fa-rocket"></i> Get Started</a>
+        <a href="#services" class="btn-outline"><i class="fa-solid fa-list"></i> Our Services</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="dashboard-card">
+        <div class="dash-header">
+          <div class="dash-avatar">🎓</div>
+          <div>
+            <div class="dash-title">Student Dashboard</div>
+            <div class="dash-sub">Academic Progress Tracker</div>
+          </div>
+        </div>
+        <div class="dash-stats">
+          <div class="stat-box">
+            <div class="stat-num gold">100+</div>
+            <div class="stat-label">Projects Done</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num emerald">95%</div>
+            <div class="stat-label">Success Rate</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" style="color:#3b82f6">4.9★</div>
+            <div class="stat-label">Avg. Rating</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" style="color:#8b5cf6">24h</div>
+            <div class="stat-label">Response Time</div>
+          </div>
+        </div>
+        <div class="dash-progress">
+          <div class="prog-row"><span>Academic Writing</span><span>92%</span></div>
+          <div class="prog-bar"><div class="prog-fill gold" style="width:92%"></div></div>
+          <div class="prog-row"><span>Project Development</span><span>88%</span></div>
+          <div class="prog-bar"><div class="prog-fill emerald" style="width:88%"></div></div>
+          <div class="prog-row"><span>Career Readiness</span><span>97%</span></div>
+          <div class="prog-bar"><div class="prog-fill blue" style="width:97%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-eyebrow">Who We Are</div>
+        <h2 class="section-title">Bridging the Gap Between Academia &amp; Career</h2>
+        <p>Campus Support Center is dedicated to helping students navigate the complexities of academic life. We bridge the gap between academic theory and professional practice, ensuring students submit high-quality work and graduate career-ready.</p>
+        <p>We focus on original, human-written content and practical skill development — because real growth comes from understanding, not shortcuts.</p>
+        <a href="#contact" class="about-link">Work with us <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-num">100+</div>
+          <div class="trust-label">Projects Completed</div>
+        </div>
+        <div class="trust-card emerald">
+          <div class="trust-num">95%</div>
+          <div class="trust-label">Success Rate</div>
+        </div>
+        <div class="trust-card blue">
+          <div class="trust-num">4.9★</div>
+          <div class="trust-label">Average Rating</div>
+        </div>
+        <div class="trust-card purple">
+          <div class="trust-num">24h</div>
+          <div class="trust-label">Avg. Response</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-eyebrow">What We Offer</div>
+        <h2 class="section-title">Services Designed for Student Success</h2>
+      </div>
+      <p class="section-desc" style="max-width:320px;">From thesis writing to tech project builds — we have you covered at every stage.</p>
+    </div>
+    <div class="services-grid">
+
+      <!-- Service 1 -->
+      <div class="service-card">
+        <div class="service-icon gold"><i class="fa-solid fa-pen-nib"></i></div>
+        <div class="service-title">Academic Writing</div>
+        <p class="service-desc">Professional academic writing support that prioritizes clarity, structure, and originality. We help you meet institutional standards while building your own voice.</p>
+        <div class="service-tags">
+          <span class="tag">Report Writing</span>
+          <span class="tag">Defence Support</span>
+          <span class="tag">Thesis Guidance</span>
+          <span class="tag">AI-Detection Friendly</span>
+          <span class="tag">Natural Style</span>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card">
+        <div class="service-icon emerald"><i class="fa-solid fa-code"></i></div>
+        <div class="service-title">Project Development</div>
+        <p class="service-desc">End-to-end technical project development with full documentation — so you not only submit, but truly understand what you built.</p>
+        <div class="service-tags">
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Web Apps</span>
+          <span class="tag">Mobile Apps</span>
+          <span class="tag">Documentation</span>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card">
+        <div class="service-icon blue"><i class="fa-solid fa-person-chalkboard"></i></div>
+        <div class="service-title">Presentation &amp; Soft Skills</div>
+        <p class="service-desc">Craft compelling presentations and build the soft skills that set you apart — from data storytelling to confident defence delivery.</p>
+        <div class="service-tags">
+          <span class="tag">Professional PPT</span>
+          <span class="tag">Excel Analysis</span>
+          <span class="tag">Defence Preparation</span>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card">
+        <div class="service-icon purple"><i class="fa-solid fa-briefcase"></i></div>
+        <div class="service-title">CV &amp; Coding Profile Boost</div>
+        <p class="service-desc">Get your professional presence in order — from an ATS-optimized tech CV to a competitive coding profile that actually gets noticed.</p>
+        <div class="service-tags">
+          <span class="tag">LeetCode Setup</span>
+          <span class="tag">Codeforces</span>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Tech CV Optimization</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="section-inner">
+    <div style="margin-bottom:3rem;">
+      <div class="section-eyebrow">Get in Touch</div>
+      <h2 class="section-title">Let's Start Your Journey</h2>
+    </div>
+    <div class="contact-grid">
+
+      <!-- Form -->
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Sarah Ahmed" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="sarah@university.edu" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject" required>
+            <option value="" disabled selected>Select a service...</option>
+            <option>Academic Writing</option>
+            <option>Project Development</option>
+            <option>Presentation &amp; Soft Skills</option>
+            <option>CV &amp; Coding Profile Boost</option>
+            <option>Other / General Enquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell us about your project, deadline, and any specific requirements..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p class="contact-intro">Prefer to reach out directly? We're available on WhatsApp for quick replies. Typically respond within a few hours.</p>
+
+        <a href="https://wa.me/1234567890" target="_blank" class="contact-item">
+          <div class="contact-icon ci-whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <div class="contact-item-label">WhatsApp</div>
+            <div class="contact-item-value">+1 234 567 890</div>
+          </div>
+        </a>
+
+        <a href="mailto:info@campussupport.com" class="contact-item">
+          <div class="contact-icon ci-email"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value">info@campussupport.com</div>
+          </div>
+        </a>
+
+        <a href="tel:+1234567890" class="contact-item">
+          <div class="contact-icon ci-phone"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-value">+123 456 7890</div>
+          </div>
+        </a>
+
+        <div class="contact-item" style="cursor:default;">
+          <div class="contact-icon ci-address"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="contact-item-label">Address</div>
+            <div class="contact-item-value">123 University Avenue, Knowledge City, KC 101</div>
+          </div>
+        </div>
+
+        <a href="https://www.facebook.com/profile.php?id=61589567541223" target="_blank" class="contact-item">
+          <div class="contact-icon ci-facebook"><i class="fa-brands fa-facebook-f"></i></div>
+          <div>
+            <div class="contact-item-label">Facebook</div>
+            <div class="contact-item-value">Campus Support Center</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>© 2024 <span>Campus Support Center</span>. All rights reserved. Built with care for students.</p>
+</footer>
+
+<!-- Scroll to Top -->
+<button id="scrollTop" aria-label="Scroll to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
